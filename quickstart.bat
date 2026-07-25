@@ -1,6 +1,5 @@
 @echo off
-REM Quickstart Script for testing BodilyDesires
-REM This bypasses the main menu and loads directly into 'TestWorld'
-
-echo Starting Vintage Story Test Environment...
-"%VINTAGE_STORY%\Vintagestory.exe" -oTestWorld -pcreativebuilding
+REM Launch BodilyDesires against the isolated testbed (windowed + synced login).
+setlocal
+cd /d "%~dp0.."
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0..\tools\Start-BodilyDesiresClient.ps1"

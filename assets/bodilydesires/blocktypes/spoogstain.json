@@ -2,14 +2,32 @@
 	"code": "spoogstain",
 	"class": "Block",
 	"behaviors": [ {"name": "Decor", "properties": {"sides": ["north", "east", "south", "west", "up", "down"], "notFullFace":true, "thickness": 0.0, "removable": true}} ],
+	"attributes": {
+		"handbook": {
+			"exclude": true
+		}
+	},
 	"vertexFlags": { "zOffset": 1 },
+	"renderpass": "Decor",
+	"variantgroups": [
+		{ "code": "set", "states": ["1"] },
+		{ "code": "col", "states": ["1","2","3","4","5","6"] },
+		{ "code": "row", "states": ["1","2","3","4","5","6"] }
+	],
 	"drawtype": "surfacelayer",
-	"renderpass": "Transparent",
+	"doNotRenderAtLod2": true,
+	"shapeInventory": {
+		"base": "game:block/basic/layers/0voxel", "rotateX": 90
+	},
 	"sidesolid": { "all": false },
 	"sideopaque": { "all": false },
+	"blockmaterial": "Cloth",
 	"replaceable": 5500,
 	"resistance": 0,
+	"lightAbsorption": 0,
 	"textures": {
-		"all": { "base": "bodilydesires:block/spoogstain" }
-	}
+		"all": { "base": "block/spoogstain" }
+	},
+	"drops": [],
+	"materialDensity": 400
 }
